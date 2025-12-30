@@ -1,0 +1,30 @@
+{
+  "site_overview": {
+    "name": "TBot Systems \u2013 AI Web App Demo",
+    "description": "AI\u2011powered IT solutions catalog inspired by Jabra\u2011style enterprise UI."
+  },
+  "solutions_catalog": [
+    {
+      "category": "Cloud Services",
+      "services": [
+        {
+          "title": "Cloud Migration",
+          "short_description": "Seamless migration to scalable cloud environments.",
+          "key_features": [
+            "Hybrid Architecture",
+            "Azure & AWS Ready",
+            "Secure Migration"
+          ],
+          "cta_text": "Explore Cloud Solutions"
+        }
+      ]
+    }
+  ],
+  "blog_summaries": [
+    {
+      "title": "Building Modern IT Infrastructure",
+      "summary": "Key considerations for scalable enterprise systems.",
+      "read_time": "3 min"
+    }
+  ]
+}
